@@ -10,8 +10,9 @@
 * Accessing your linux server using Remmina through SSH connection  
  * [on Client] - install Remmina 
  * [on Server] - install vnc4server and start it
- * [on Client] - start Remmina and set the following options:`
-  * Basic-->Server: localhost:5901  
-  * SSH-->Enable SSH Tunerl: (checked)
-  * SSH-->Custom: {i_paddress_of_your_server}:{SHH_port_number}
-  * SSH-->User name: {your_user_name}
+ * [on Client] - start Remmina and set the following options:  
+    * Basic-->Server: localhost:5901  
+    * SSH-->Enable SSH Tunerl: (checked)  
+    * SSH-->Custom: {i_paddress_of_your_server}:{SHH_port_number}  
+    * SSH-->User name: {your_user_name}   
+
