@@ -15,5 +15,10 @@
     * SSH-->Enable SSH Tunerl: (checked)  
     * SSH-->Custom: {i_paddress_of_your_server}:{SHH_port_number}  
     * SSH-->User name: {your_user_name}   
- * [on Client] - connect using Remmina
+ * [on Client] - connect using Remmina   
+  
+* ssh -p {port_number} {user@ipaddress} -L 8888:localhost:5901
+ssh -p {port_number} {user@ipaddres} -R 6000:localhost:6000
+
+
 
