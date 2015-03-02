@@ -1,7 +1,17 @@
-* Accessing your router configuration website remotely throught the SSH
- * connect to your server using the followin SSH command  
+* Accessing your router configuration website remotely throught the SSH  
+
+ * connect to your linux server using the followin SSH command  
    `ssh -p {the_SSH_port_you_are_using} {ip_address_of_your_server} -L 8888:192.168.0.1:80`  
    where the '192.168.0.1' is the ip address of your router within your local network.
  * Now open your web browser on your client and enter  
   `http://localhost:8888/`  
-  this will open your router configuration site
+  this will open your router configuration site  
+
+* Accessing your linux server using Remmina through SSH connection  
+ * [on Client] - install Remmina 
+ * [on Server] - install vnc4server and start it
+ * [on Client] - start Remmina and set the following options:`
+  * Basic-->Server: localhost:5901  
+  * SSH-->Enable SSH Tunerl: (checked)
+  * SSH-->Custom: {i_paddress_of_your_server}:{SHH_port_number}
+  * SSH-->User name: {your_user_name}
