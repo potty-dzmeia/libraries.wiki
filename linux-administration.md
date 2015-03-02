@@ -15,4 +15,5 @@
     * SSH-->Enable SSH Tunerl: (checked)  
     * SSH-->Custom: {i_paddress_of_your_server}:{SHH_port_number}  
     * SSH-->User name: {your_user_name}   
+ * [on Client] - connect using Remmina
 
