@@ -19,6 +19,11 @@
   
 * ssh -p {port_number} {user@ipaddress} -L 8888:localhost:5901  
 ssh -p {port_number} {user@ipaddres} -R 6000:localhost:6000
-
-
+ 
+* Using backports on debian wheezy    
+ * add this line to your /etc/apt/source.list file:  
+`deb http://http.debian.net/debian wheezy-backports main `  
+ * Run `aptitude update`  
+ * Run `aptitude -t wheezy-backports search "package"` to find the desired package  
+ * Run `aptitude -t wheezy-backports install "package"` to install
 
