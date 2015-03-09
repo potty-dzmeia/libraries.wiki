@@ -11,7 +11,7 @@
  * [on Client] - install Remmina 
  * [on Server] - install vnc4server and start it by writing `vnc4server`
  * [on Client] - start Remmina and set the following options:  
-    * Basic-->Server: localhost:5901  
+    * Basic-->Server: localhost:5901  (assuming your DISPLAY number is 1)
     * SSH-->Enable SSH Tunerl: (checked)  
     * SSH-->Custom: {i_paddress_of_your_server}:{SHH_port_number}  
     * SSH-->User name: {your_user_name}   
