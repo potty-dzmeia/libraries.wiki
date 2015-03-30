@@ -31,7 +31,7 @@ ssh -p {port_number} {user@ipaddres} -R 6000:localhost:6000
  * Preconditions: **eth0** is the main adapter; **eth1** is the USB adapter
  * On the PC write: `sudo iptables --table nat --append POSTROUTING --out‐interface eth0 ‐j MASQUERADE`
  * On the PC write: `sudo iptables --append FORWARD --in‐interface eth1 ‐j ACCEPT`
- * On the PC write: `sudo bash ‐c "echo 1 > /proc/sys/net/ipv4/ip_forward"` 
+ * On the PC write: `sudo bash ‐c 'echo 1 > /proc/sys/net/ipv4/ip_forward'` 
  * On the BBB write: `/sbin/route add default gw 192.168.7.1`
  * On the BBB write(optional): `echo "nameserver 8.8.8.8" >> /etc/resolv.conf`
  * On the BBB (optional) add the following line `dns-nameservers 8.8.8.8`to the file `/etc/network/interfaces` 
