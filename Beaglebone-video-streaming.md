@@ -14,7 +14,7 @@
    `install --mode=644 -D www/* /usr/local/www`  
 
 * On Beaglebone **start** MJPG-streamer 
-  `./mjpg_streamer -i "./input_uvc.so -d /dev/video0" -o "./output_http.so -p 8090 -w ./www" `
+  `./mjpg-streamer/mjpg_streamer -i "./mjpg-streamer/input_uvc.so -d /dev/video0 -f 30 -r 1280x720" -o "./mjpg-streamer/output_http.so -p 8090 -w ./mjpg-streamer/www"`
 
 * On PC visit the website  
-  `http://<IP-address>:8080`
+  `http://<IP-address>:8090`
