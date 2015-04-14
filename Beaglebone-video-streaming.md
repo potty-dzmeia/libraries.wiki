@@ -1,4 +1,4 @@
-* On Beaglebone - nstall the following packages:
+* On Beaglebone - install the following packages:
  * **libjpeg8-dev** - Development files for the IJG JPEG library
  * **imagemagick** - image manipulation programs 
  * **libv4l-dev** - Collection of video4linux support libraries (development files)
@@ -15,3 +15,6 @@
 
 * On Beaglebone **start** MJPG-streamer 
   `./mjpg_streamer -i "./input_uvc.so -d /dev/video0" -o "./output_http.so -p 8090 -w ./www" `
+
+* On PC visit the website  
+  `http://<IP-address>:8080`
