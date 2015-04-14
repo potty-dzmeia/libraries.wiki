@@ -38,11 +38,24 @@ ssh -p {port_number} {user@ipaddres} -R 6000:localhost:6000
 
 * ###  Add Multiple WiFi Access Points 
  * In the file /etc/network/interfaces set the following:  
-   `allow-hotplug wlan0`   
-   `auto wlan0`   
-   `iface wlan0 inet dhcp`   
-   `pre-up wpa_supplicant -Dwext -i wlan0 -c /etc/wpa_supplicant/wpa_supplicant.conf -B`   
+  >  allow-hotplug wlan0   
+>    auto wlan0   
+>    iface wlan0 inet dhcp   
+>    pre-up wpa_supplicant -Dwext -i wlan0 -c /etc/wpa_supplicant/wpa_supplicant.conf -B   
   
- * Generate your psk for each of your access points: `wpa_passphrase <ssid> <passphrase>`
- * In the file /etc/wpa_supplicant/wpa_supplicant.conf add the following:
+ * In the file /etc/wpa_supplicant/wpa_supplicant.conf add the following:   
 
+   >   ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev   
+>   update_config=1   
+>   
+>   network={  
+>     ssid="porkin-1"  
+>     psk="ZombiBastard99"  
+>     id_str="home"  
+>   } 
+>   
+>   network={  
+>     ssid="Inteno-1111"  
+>     psk="12345678"  
+>     id_str="work"  
+  
