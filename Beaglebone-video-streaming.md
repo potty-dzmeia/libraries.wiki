@@ -4,5 +4,11 @@
  * **libv4l-dev** - Collection of video4linux support libraries (development files)
  
 * On Beaglebone - install **MJPG-streamer **
- * download it (mjpg-streamer_r94-1_i386.deb) from `http://sourceforge.net/projects/mjpg-streamer/?source=navbar ` 
- * install it: `dpkg -i mjpg-streamer_r94-1_i386.deb`
+ * download it `wget https://github.com/shrkey/mjpg-streamer/raw/master/mjpg-streamer.tar.gz` 
+ * unzip: `tar -xvf ./mjpg-streamer.tar.gz`
+ * make: `sudo make install` 
+   * result is:
+   install --mode=755 mjpg_streamer /usr/local/bin
+   `install --mode=644 input_uvc.so output_file.so output_udp.so output_http.so input_testpicture.so input_file.so /usr/local/lib/` 
+   `install --mode=755 -d /usr/local/www` 
+   `install --mode=644 -D www/* /usr/local/www` 
