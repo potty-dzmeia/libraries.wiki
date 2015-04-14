@@ -7,8 +7,8 @@
  * download it `wget https://github.com/shrkey/mjpg-streamer/raw/master/mjpg-streamer.tar.gz` 
  * unzip: `tar -xvf ./mjpg-streamer.tar.gz`
  * make: `sudo make install` 
-   * result is:
-   install --mode=755 mjpg_streamer /usr/local/bin
-   `install --mode=644 input_uvc.so output_file.so output_udp.so output_http.so input_testpicture.so input_file.so /usr/local/lib/` 
-   `install --mode=755 -d /usr/local/www` 
-   `install --mode=644 -D www/* /usr/local/www` 
+   * result is:   
+   `install --mode=755 mjpg_streamer /usr/local/bin`  
+   `install --mode=644 input_uvc.so output_file.so output_udp.so output_http.so input_testpicture.so input_file.so /usr/local/lib/`  
+   `install --mode=755 -d /usr/local/www`  
+   `install --mode=644 -D www/* /usr/local/www`  
