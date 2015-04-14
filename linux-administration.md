@@ -36,3 +36,13 @@ ssh -p {port_number} {user@ipaddres} -R 6000:localhost:6000
  * On the BBB write(optional): `echo "nameserver 8.8.8.8" >> /etc/resolv.conf`
  * On the BBB (optional) add the following line `dns-nameservers 8.8.8.8`to the file `/etc/network/interfaces` 
 
+* ###  Add Multiple WiFi Access Points 
+ * In the file /etc/network/interfaces set the following:  
+   `allow-hotplug wlan0`   
+   `auto wlan0`   
+   `iface wlan0 inet dhcp`   
+   `pre-up wpa_supplicant -Dwext -i wlan0 -c /etc/wpa_supplicant/wpa_supplicant.conf -B`   
+  
+ * Generate your psk for each of your access points: `wpa_passphrase <ssid> <passphrase>`
+ * In the file /etc/wpa_supplicant/wpa_supplicant.conf add the following:
+
