@@ -6,3 +6,8 @@
  * Install **mplayer** (not mplayer2!) 
  * Write: `mplayer -ao alsa:device=default=Device beethoven.mp3`
   * Takes around **45%** processor time: 
+
+### Play mp3 files with mpg321 
+ * Istall **mpg321**
+ * Write: `???` 
+   * Takes around ???% processor time:
