@@ -11,3 +11,7 @@
  * Istall **mpg321**
  * Write: `???` 
    * Takes around ???% processor time:
+
+
+### Play mp3 files with mpg321 
+ * Write: `aplay -D hw:1,0 vardar.wav `
