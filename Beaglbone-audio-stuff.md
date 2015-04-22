@@ -17,5 +17,12 @@
  * Write: `aplay -D hw:1,0 vardar.wav `
 
 #### Text to speech with pico2wave 
- * Create the .wav file by: `pico2wave -w=./test1.wav "5  Volt BAttery voltage is low!"`
- * Play the file mplayer test1.wav
+ * Because pic2wave is missing for debian wheezy it needs to be installed manually:
+  * `wget http://http.us.debian.org/debian/pool/non-free/s/svox/libttspico-data_1.0+git20130326-3_all.deb` 
+  * `wget http://ftp.us.debian.org/debian/pool/non-free/s/svox/libttspico0_1.0+git20130326-3_armhf.deb` 
+  * `wget http://ftp.us.debian.org/debian/pool/non-free/s/svox/libttspico-utils_1.0+git20130326-3_armhf.deb` 
+  * `sudo dpkg -i libttspico-data_1.0+git20130326-3_all.deb`  
+  * `sudo dpkg -i libttspico0_1.0+git20130326-3_armhf.deb` 
+  * `sudo dpkg -i libttspico-utils_1.0+git20130326-3_armhf.deb` 
+ * Create the .wav file by: ` pico2wave -w test.wav "Testing 1 2 3"`
+ * Play the file: `mplayer test.wav`
