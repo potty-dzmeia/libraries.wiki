@@ -37,8 +37,8 @@
   * wget http://hts.sp.nitech.ac.jp/archives/2.1/festvox_nitech_us_jmk_arctic_hts-2.1.tar.bz2
   * wget http://hts.sp.nitech.ac.jp/archives/2.1/festvox_nitech_us_rms_arctic_hts-2.1.tar.bz2
   * wget http://hts.sp.nitech.ac.jp/archives/2.1/festvox_nitech_us_slt_arctic_hts-2.1.tar.bz2
- * Unpack the voices `for t in `ls` ; do tar xvf $t ; done`
- * Copy the voices into the festival directory
+ * Unpack the voices `for t in ``ls`` ; do tar xvf $t ; done`
+ * Copy the voices into the festival directory:
   * `sudo mkdir -p /usr/share/festival/voices/us`  
     `sudo mv lib/voices/us/* /usr/share/festival/voices/us/`  
     `sudo mv lib/hts.scm /usr/share/festival/hts.scm`  
