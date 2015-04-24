@@ -26,3 +26,31 @@
   * `sudo dpkg -i libttspico-utils_1.0+git20130326-3_armhf.deb` 
  * Create the .wav file by: ` pico2wave -w test.wav "Testing 1 2 3"`
  * Play the file: `mplayer test.wav`
+
+#### Text-To-Speech with festival
+ * Install festival: `aptitude install festival`
+ * Download the following HTS voices from here: http://hts.sp.nitech.ac.jp/archives/2.1/ 
+   (Note: HTS voices are with the best quality)  
+  * wget http://hts.sp.nitech.ac.jp/archives/2.1/festvox_nitech_us_awb_arctic_hts-2.1.tar.bz2
+  * wget http://hts.sp.nitech.ac.jp/archives/2.1/festvox_nitech_us_bdl_arctic_hts-2.1.tar.bz2
+  * wget http://hts.sp.nitech.ac.jp/archives/2.1/festvox_nitech_us_clb_arctic_hts-2.1.tar.bz2
+  * wget http://hts.sp.nitech.ac.jp/archives/2.1/festvox_nitech_us_jmk_arctic_hts-2.1.tar.bz2
+  * wget http://hts.sp.nitech.ac.jp/archives/2.1/festvox_nitech_us_rms_arctic_hts-2.1.tar.bz2
+  * wget http://hts.sp.nitech.ac.jp/archives/2.1/festvox_nitech_us_slt_arctic_hts-2.1.tar.bz2
+ * Unpack the voices `for t in `ls` ; do tar xvf $t ; done`
+ * Copy the voices into the festival directory
+  * `sudo mkdir -p /usr/share/festival/voices/us`  
+    `sudo mv lib/voices/us/* /usr/share/festival/voices/us/`  
+    `sudo mv lib/hts.scm /usr/share/festival/hts.scm`  
+ * For each of the languages do the specified actions from below.  
+   (Note: This is a fix for the `Error: HTS_Model_load_pdf: Failed to load header of pdfs`  
+         For more info check here https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=589614):
+  * Modify the the following parts of the *_ths.scm file for the language (e.g. `/usr/share/festival/voices/us/nitech_us_awb_arctic_hts/festvox/nitech_us_awb_arctic_hts.scm`) 
+    * `(require 'hts)`  
+     `(require_module 'hts_engine)`  
+     change to   
+     `(require 'hts21compat)`  
+     `(require_module 'hts21_engine)`  
+    * `(Parameter.set 'Synth_Method 'HTS)`  
+     change to   
+     `(Parameter.set 'Synth_Method 'HTS21)`  
