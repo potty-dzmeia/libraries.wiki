@@ -20,7 +20,7 @@
 * ### ssh -p {port_number} {user@ipaddress} -L 8888:localhost:5901  
 ssh -p {port_number} {user@ipaddres} -R 6000:localhost:6000
  
-* ### Using backports on debian wheezy    
+* ### Using backports on debian wheezs                                                                         - GNU mailutils utilities for handling mail                 y    
  * add this line to your /etc/apt/source.list file:  
 `deb http://http.debian.net/debian wheezy-backports main `  
  * Run `aptitude update`  
@@ -65,4 +65,16 @@ ssh -p {port_number} {user@ipaddres} -R 6000:localhost:6000
 >         id_str="gigaset"  
 >    }  
   
+* ###  Send emails from the command line (using MTA)  
+ * Install **ssmtp** (uninstall Exim4 if installed)   
+  * Add the following to the /etc/ssmtp/ssmtp.conf:
+> mailhub=smtp.gmail.com:587  
+> hostname=PC-At_work  
+> UseTLS=YES  
+> UseSTARTTLS=YES  
+> AuthUser=myemail@gmail.com  
+> AuthPass=mypassword  
+
+ * Install **mailutils**  
+ * Send my by writing `mail  email_here@gigaset.com`
   
