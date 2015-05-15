@@ -20,7 +20,7 @@
 * ### ssh -p {port_number} {user@ipaddress} -L 8888:localhost:5901  
 ssh -p {port_number} {user@ipaddres} -R 6000:localhost:6000
  
-* ### Using backports on debian wheezs                                                                         - GNU mailutils utilities for handling mail                 y    
+* ### Using backports on debian 
  * add this line to your /etc/apt/source.list file:  
 `deb http://http.debian.net/debian wheezy-backports main `  
  * Run `aptitude update`  
