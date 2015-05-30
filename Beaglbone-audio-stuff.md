@@ -12,6 +12,9 @@
  * Write: `???` 
    * Takes around ???% processor time:
 
+#### Test microphone
+ * `arecord -f S16_LE -r 8000 -D default > record.wav`
+
 
 #### Play mp3 files with mpg321 
  * Write: `aplay -D hw:1,0 vardar.wav `
