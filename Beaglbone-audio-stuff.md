@@ -17,6 +17,10 @@
  * `arecord -D plughw:0,0 -f cd ./test.wav`
 
 
+#### Speech recognition (beaglebone optimized)
+ * `pocketsphinx_continuous -hmm /root/development/sphinx/cmusphinx-en-us-ptm-8khz-5.2   -lm 2472.lm -dict 2472.dic -inmic yes  -ds 2 -topn 2 -maxwpf 5  -maxhmmpf 3000 -pl_window 10 -samprate 8000 -nfft 256`
+
+
 #### Play mp3 files with mpg321 
  * Write: `aplay -D hw:1,0 vardar.wav `
 
