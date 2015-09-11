@@ -78,3 +78,8 @@ ssh -p {port_number} {user@ipaddres} -R 6000:localhost:6000
  * Install **mailutils**  
  * Send my by writing `mail  email_here@gigaset.com`
   
+* ### Connect to Serial Com Port remotely through TCP
+ * On the remote machine (windows) start `Pira CZ Remote COM Port`:
+    * [www.pira.cz](www.pira.cz)
+ * On the client machine (linux) use socat:
+    * `sudo socat pty,link=$HOME/dev/vmodem0 tcp:192.168.2.20:5555`
