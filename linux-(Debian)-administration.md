@@ -79,7 +79,9 @@ ssh -p {port_number} {user@ipaddres} -R 6000:localhost:6000
  * Send my by writing `mail  email_here@gigaset.com`
   
 * ### Connect to Serial Com Port remotely through TCP
- * On the remote machine (windows) start `Pira CZ Remote COM Port`:
+ * On the remote machine (windows) start server service `Pira CZ Remote COM Port`:
     * [www.pira.cz](www.pira.cz)
- * On the client machine (linux) use socat:
+    * example: the service will listen on port 5555 and will have the ip addres 192.168.2.20
+ * On the client machine (linux) use socat to connect to the server:
     * `sudo socat pty,link=$HOME/dev/vmodem0 tcp:192.168.2.20:5555`
+    * after execution of the command a virtual COM port `vmodem0` will be created in directory `$HOME/dev/`
