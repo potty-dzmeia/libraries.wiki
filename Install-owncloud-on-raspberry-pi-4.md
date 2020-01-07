@@ -21,3 +21,10 @@ or edit the `/etc/group` file
 
 ### PHP extensions needed to use ownCloud
 `sudo apt-get install php-mysql php-mbstring php-gettext php-intl php-redis php-imagick php-igbinary php-gmp php-curl php-gd php-zip php-imap php-ldap php-bz2 php-phpseclib`
+
+
+### Register owncloud trusted key
+`wget -nv https://download.owncloud.org/download/repositories/production/Debian_9.0/Release.key -O Release.key`
+`sudo apt-key add - < Release.key`
+
+
