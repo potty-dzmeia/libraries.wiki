@@ -20,6 +20,4 @@ or edit the `/etc/group` file
 `sudo apt install smbclient`
 
 ### PHP extensions needed to use ownCloud
-`sudo apt install php-mysql php-mbstring php-gettext php-intl php-redis \`
-     `php-imagick php-igbinary php-gmp php-curl php-gd php-zip php-imap \`
-     `php-ldap php-bz2 php-phpseclib`
+`sudo apt install php-mysql php-mbstring php-gettext php-intl php-redis php-imagick php-igbinary php-gmp php-curl php-gd php-zip php-imap php-ldap php-bz2 php-phpseclib`
