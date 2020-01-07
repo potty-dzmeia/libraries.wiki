@@ -16,4 +16,10 @@ or edit the `/etc/group` file
 ### Install PHP
 `sudo apt-get install php php-gd php-sqlite3 php-curl libapache2-mod-php`
 
-### 
+### Applications suggested for the use with ownCloud
+sudo apt install smbclient
+
+### PHP extensions needed to use ownCloud
+sudo apt install php-mysql php-mbstring php-gettext php-intl php-redis \
+     php-imagick php-igbinary php-gmp php-curl php-gd php-zip php-imap \
+     php-ldap php-bz2 php-phpseclib
