@@ -1,3 +1,6 @@
+### Setup localization options ( en_US.UTF-8)
+`raspi-config`
+
 ### Create new account - e.g.: mypi
 `sudo adduser mypi`
 
@@ -20,11 +23,18 @@ or edit the `/etc/group` file
 `sudo apt-get install smbclient`
 
 ### PHP extensions needed to use ownCloud
-`sudo apt-get install php-mysql php-mbstring php-gettext php-intl php-redis php-imagick php-igbinary php-gmp php-curl php-gd php-zip php-imap php-ldap php-bz2 php-phpseclib`
-
+`sudo apt-get install php-mysql php-mbstring php-gettext php-intl php-redis php-imagick php-igbinary php-gmp php-curl php-gd php-zip php-imap php-ldap php-bz2 php-phpseclib php-xml`
 
 ### Register owncloud trusted key
 `wget -nv https://download.owncloud.org/download/repositories/production/Debian_9.0/Release.key -O Release.key`
 then add it to APT `sudo apt-key add - < Release.key`
+
+### Add the official OwnCloud package repository to Raspbian
+`echo 'deb http://download.owncloud.org/download/repositories/production/Debian_9.0/ /' > /etc/apt/sources.list.d/owncloud.list`
+
+### MariaDb
+`sudo apt install mariadb-server mariadb-client `
+    
+
 
 
