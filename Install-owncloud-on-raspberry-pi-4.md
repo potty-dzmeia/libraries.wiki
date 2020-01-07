@@ -32,15 +32,26 @@ then add it to APT `sudo apt-key add - < Release.key`
 ### Add the official OwnCloud package repository to Raspbian
 `echo 'deb http://download.owncloud.org/download/repositories/production/Debian_9.0/ /' > /etc/apt/sources.list.d/owncloud.list`
 
-### Avoid Automatic Upgrades
-If you are using APT, use apt-mark hold to mark the owncloud-files package as held. Here’s an example of how to do so:
-`apt-mark hold owncloud-files`
-
 ### MariaDb
 `sudo apt install mariadb-server mariadb-client `
 
 
     
+
+
+
+## Avoid Automatic Upgrades
+### If you are using APT, use apt-mark hold to mark the owncloud-files package as held. Here’s an example of how to do so:
+`apt-mark hold owncloud-files`
+
+### To see if owncloud-files has already been held, use the showhold command, as in the following example. If it’s printed out to the console, then it’s being held.
+
+`apt-mark showhold owncloud-files`
+
+### To unset owncloud-files as held back, use the unhold command, as in the example below.
+
+`apt-mark unhold owncloud-files`
+
 
 
 
