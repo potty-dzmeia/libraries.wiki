@@ -8,5 +8,12 @@ or edit the `/etc/group` file
 ### Lock the old "pi" user by removing the password
 `sudo passwd -d pi`
 
+### Install Apache 2 and SQLite
+`sudo apt-get install apache2 sqlite`
 
+`sudo service apache2 restart`
 
+### Install PHP
+`sudo apt-get install php php-gd php-sqlite3 php-curl libapache2-mod-php`
+
+### 
