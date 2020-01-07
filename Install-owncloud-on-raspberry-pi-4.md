@@ -25,6 +25,6 @@ or edit the `/etc/group` file
 
 ### Register owncloud trusted key
 `wget -nv https://download.owncloud.org/download/repositories/production/Debian_9.0/Release.key -O Release.key`
-`sudo apt-key add - < Release.key`
+then add it to APT `sudo apt-key add - < Release.key`
 
 
