@@ -32,13 +32,29 @@ then add it to APT `sudo apt-key add - < Release.key`
 ### Add the official OwnCloud package repository to Raspbian
 `echo 'deb http://download.owncloud.org/download/repositories/production/Debian_9.0/ /' > /etc/apt/sources.list.d/owncloud.list`
 
+### Enable the Apache mod_rewrite module
+For ownCloud to work correctly, we need the module mod_rewrite
+`sudo a2enmod rewrite`
+
 ### MariaDb
 `sudo apt install mariadb-server mariadb-client `
 
+### Configure the Database
+login to the MariaDB console as the root user
+`sudo mysql -u root -p`
+ create a new database owncloud
+`create database owncloud;`
+Create the user for owncloud
+`CREATE USER IF NOT EXISTS 'owncloud'@'localhost' IDENTIFIED BY 'YOUR_PASS';`
+grant all privileges to the owncloud database to the user owncloud
+`GRANT ALL PRIVILEGES ON owncloud.* TO 'owncloud'@'localhost';`
 
-    
 
 
+### 
+
+### Disable Transparent Huge Pages (THP)
+ToDo
 
 ### Avoid Automatic Upgrades - **ToDo**
 If you are installing ownCloud using one of the various Linux package managers, we strongly recommend that you avoid automatically updating the owncloud-files package, when running a system update or upgrade and when upgrading other packages. That way, there are no surprise changes (whether positive or negative) to your ownCloud installation.
