@@ -90,6 +90,8 @@ to access and configure ownCloud through the WebUI --> enter the IP into the web
 
 ## Optional steps
 
+***
+
 ### Avoid Automatic Upgrades - **ToDo**
 If you are installing ownCloud using one of the various Linux package managers, we strongly recommend that you avoid automatically updating the owncloud-files package, when running a system update or upgrade and when upgrading other packages. That way, there are no surprise changes (whether positive or negative) to your ownCloud installation.
 
@@ -144,4 +146,5 @@ and modify so that:
 In your router enable port forwarding so that the port 443 is forwarded to the raspberry pi
 
 
-
+## Enable fail2ban
+ToDo
