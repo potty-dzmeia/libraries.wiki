@@ -104,6 +104,16 @@ To unset owncloud-files as held back, use the unhold command, as in the example 
 
 `apt-mark unhold owncloud-files`
 
+### Add owncloud/cron.php to cron
+`crontab -u www-data -e
 
+and add the line: 
+`*/15  *  *  *  * php -f /var/www/owncloud/cron.php`
+
+### Enable HTTPS
+If owncloud will be accessed from the outside world (i.e. WAN) HTTPS needs to be enable
+
+Generate certificate
+`dsfdf`
 
 
