@@ -110,26 +110,34 @@ To unset owncloud-files as held back, use the unhold command, as in the example 
 and add the line: 
 `*/15  *  *  *  * php -f /var/www/owncloud/cron.php`
 
-### Enable HTTPS for Apache2
+## Enable HTTPS for Apache2
 If owncloud will be accessed from the outside world (i.e. WAN) HTTPS needs to be enable.
 
-Generate self-signed certificate:
+### Generate self-signed certificate:
 `openssl req -new -newkey rsa:4096 -x509 -sha256 -days 1000 -nodes -out MyCertificate.crt -keyout MyKey.key```
 
-Enabling SSL Support
+### Enabling SSL Support
 `sudo a2enmod ssl` and then `a2ensite default-ssl`
 
 ### Edit SSL configuration 
 `sudo nano /etc/apache2/sites-available/default-ssl.conf`
 
-Set the path to owncloud
+Set the path to owncloud: 
 `DocumentRoot /var/www/owncloud`
 
-Set the path to certificate and key files
+Set the path to certificate and key files:
 `/home/potty/certs/cert.crt`
 `/home/potty/certs/keyfile.key`
 
+### Set trusted domain for owncloud
+edit the:
+`/var/www/owncloud/config/config.php`
 
+and modify so that:
+` array (`
+    `0 => '192.168.0.193',`
+    `1 => 'borkomir.no-ip.org',`
+  `),`
 
 
 
