@@ -32,6 +32,9 @@ then add it to APT `sudo apt-key add - < Release.key`
 ### Add the official OwnCloud package repository to Raspbian
 `echo 'deb http://download.owncloud.org/download/repositories/production/Debian_9.0/ /' > /etc/apt/sources.list.d/owncloud.list`
 
+update apt-get
+` sudo apt update`
+
 ### Enable the Apache mod_rewrite module
 For ownCloud to work correctly, we need the module mod_rewrite
 `sudo a2enmod rewrite`
@@ -42,16 +45,31 @@ For ownCloud to work correctly, we need the module mod_rewrite
 ### Configure the Database
 login to the MariaDB console as the root user
 `sudo mysql -u root -p`
+
  create a new database owncloud
 `create database owncloud;`
+
 Create the user for owncloud
 `CREATE USER IF NOT EXISTS 'owncloud'@'localhost' IDENTIFIED BY 'YOUR_PASS';`
+
 grant all privileges to the owncloud database to the user owncloud
 `GRANT ALL PRIVILEGES ON owncloud.* TO 'owncloud'@'localhost';`
 
+and exit
+`exit`
 
+### Install ownCloud
+`sudo apt install owncloud-files` 
 
-### 
+### Configure Apache
+edit the Apache default site configuration file /etc/apache2/sites-enabled/000-default.conf
+change `DocumentRoot /var/www/html` to `DocumentRoot /var/www/owncloud` 
+
+Then restart apache
+`sudo systemctl restart apache2`
+
+### We are ready to access and configure ownCloud through the WebUI by entering the IP into the web browser
+
 
 ### Disable Transparent Huge Pages (THP)
 ToDo
