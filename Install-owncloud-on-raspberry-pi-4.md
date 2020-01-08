@@ -90,11 +90,6 @@ to access and configure ownCloud through the WebUI --> enter the IP into the web
 
 ## Optional steps
 
-### Disable Transparent Huge Pages (THP)
-for performance reasons disable THP
-see [this link](https://doc.owncloud.com/server/admin_manual/installation/server_prep_ubuntu_18.04.html#Disabling%20Transparent%20Huge%20Pages%20(THP))
-
-
 ### Avoid Automatic Upgrades - **ToDo**
 If you are installing ownCloud using one of the various Linux package managers, we strongly recommend that you avoid automatically updating the owncloud-files package, when running a system update or upgrade and when upgrading other packages. That way, there are no surprise changes (whether positive or negative) to your ownCloud installation.
 
