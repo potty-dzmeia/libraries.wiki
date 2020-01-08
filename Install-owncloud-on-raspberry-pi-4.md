@@ -134,10 +134,10 @@ edit the:
 `/var/www/owncloud/config/config.php`
 
 and modify so that:
-` array (`
-    `0 => '192.168.0.193',`
-    `1 => 'borkomir.no-ip.org',`
-  `),`
+` array (
+    0 => '192.168.0.193',
+    1 => 'borkomir.no-ip.org',
+  ),`
 
 
 
