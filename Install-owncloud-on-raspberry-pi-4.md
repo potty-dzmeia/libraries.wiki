@@ -68,14 +68,26 @@ change `DocumentRoot /var/www/html` to `DocumentRoot /var/www/owncloud`
 Then restart apache
 `sudo systemctl restart apache2`
 
+### Add data disk to fstab
+In my case the following line is added:
+`PARTUUID=0002ac7a-01  /media/data     ext4    defaults,noatime  0       2`
+
+To find the PARTUUID of the partition write:
+`sudo blkid`
+
+
 ### Create data directory for owncloud
 In my case `mkdir /media/data/owncloud`
 
 Change owner and group to www-data
 `sudo chown www-data:www-data -R /media/data/owncloud`
 
-### We are ready to access and configure ownCloud through the WebUI by entering the IP into the web browser
+### Ready 
+to access and configure ownCloud through the WebUI --> enter the IP into the web browser
 
+
+
+## Optional steps
 
 ### Disable Transparent Huge Pages (THP)
 ToDo
