@@ -68,6 +68,12 @@ change `DocumentRoot /var/www/html` to `DocumentRoot /var/www/owncloud`
 Then restart apache
 `sudo systemctl restart apache2`
 
+### Create data directory for owncloud
+In my case `mkdir /media/data/owncloud`
+
+Change owner and group to www-data
+`sudo chown www-data:www-data -R /media/data/owncloud`
+
 ### We are ready to access and configure ownCloud through the WebUI by entering the IP into the web browser
 
 
