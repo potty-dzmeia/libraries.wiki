@@ -110,7 +110,7 @@ To unset owncloud-files as held back, use the unhold command, as in the example 
 and add the line: 
 `*/15  *  *  *  * php -f /var/www/owncloud/cron.php`
 
-## Enable HTTPS for Apache2
+## Enable HTTPS support
 If owncloud will be accessed from the outside world (i.e. WAN) HTTPS needs to be enable.
 
 ### Generate self-signed certificate:
@@ -134,12 +134,14 @@ edit the:
 `/var/www/owncloud/config/config.php`
 
 and modify so that:
-` array (
-    0 => '192.168.0.193',
-    1 => 'borkomir.no-ip.org',
-  ),`
+` 'trusted_domains' =>`
+  `array (`
+    `0 => '192.168.0.193',`
+    `1 => 'borkomir.no-ip.org',`
+  `),`
 
-
+### Port forwarding 
+In your router enable port forwarding so that the port 443 is forwarded to the raspberry pi
 
 
 
