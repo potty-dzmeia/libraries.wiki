@@ -40,7 +40,7 @@ then add it to APT `sudo apt-key add - < Release.key`
 
 
 
-### Avoid Automatic Upgrades
+### Avoid Automatic Upgrades - **ToDo**
 If you are installing ownCloud using one of the various Linux package managers, we strongly recommend that you avoid automatically updating the owncloud-files package, when running a system update or upgrade and when upgrading other packages. That way, there are no surprise changes (whether positive or negative) to your ownCloud installation.
 
 If you are using APT, use apt-mark hold to mark the owncloud-files package as held. Here’s an example of how to do so:
