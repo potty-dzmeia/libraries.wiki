@@ -90,9 +90,7 @@ to access and configure ownCloud through the WebUI --> enter the IP into the web
 
 ## Optional steps
 
-***
-
-### Avoid Automatic Upgrades - **ToDo**
+### Avoid Automatic Upgrades
 If you are installing ownCloud using one of the various Linux package managers, we strongly recommend that you avoid automatically updating the owncloud-files package, when running a system update or upgrade and when upgrading other packages. That way, there are no surprise changes (whether positive or negative) to your ownCloud installation.
 
 If you are using APT, use apt-mark hold to mark the owncloud-files package as held. Here’s an example of how to do so:
@@ -144,6 +142,24 @@ and modify so that:
 
 ### Port forwarding 
 In your router enable port forwarding so that the port 443 is forwarded to the raspberry pi
+
+
+## Memory caching - will use Redis
+###Install 
+`apt install redis-server php-redis`
+###configure
+in
+`sudo nano /var/www/owncloud/config/config.php`
+add the following:
+`'memcache.locking' => '\OC\Memcache\Redis',`
+  `'memcache.local' => '\OC\Memcache\Redis',`
+  `'filelocking.enabled' => 'true',`
+  `'redis' => array (`
+     `'host' => 'localhost',`
+     `'port' => 0,`
+  `),`
+
+
 
 
 ## Enable fail2ban
