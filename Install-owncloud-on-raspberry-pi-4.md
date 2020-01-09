@@ -145,18 +145,25 @@ In your router enable port forwarding so that the port 443 is forwarded to the r
 
 
 ## Memory caching - will use Redis
-###Install 
+### Install 
 `apt install redis-server php-redis`
-###configure
+### configure
 in
 `sudo nano /var/www/owncloud/config/config.php`
 add the following:
+
 `'memcache.locking' => '\OC\Memcache\Redis',`
+
   `'memcache.local' => '\OC\Memcache\Redis',`
+
   `'filelocking.enabled' => 'true',`
+
   `'redis' => array (`
+
      `'host' => 'localhost',`
+
      `'port' => 0,`
+
   `),`
 
 
